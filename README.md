@@ -1,6 +1,6 @@
 # Satisfactory Server
 
-![Satisfactory](.github/logo.png "Satisfactory logo")
+![Satisfactory](https://raw.githubusercontent.com/robtme/satisfactory-server/main/.github/logo.png "Satisfactory logo")
 
 ![Release](https://img.shields.io/github/v/release/robtme/satisfactory-server)
 ![Docker Pulls](https://img.shields.io/docker/pulls/wolveix/satisfactory-server)
