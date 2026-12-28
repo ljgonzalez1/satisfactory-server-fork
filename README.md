@@ -72,7 +72,7 @@ robtme/satisfactory-server:latest
 * `--volume` -> Binds the Satisfactory config folder to the folder you specified
   Allows you to easily access your savegames
 * For the environment (`--env`) variables please
-  see [here](https://github.com/robtme/satisfactory-server#environment-variables)
+  see [here](#environment-variables)
 * `--memory-reservation=4G` -> Reserves 4GB RAM from the host for the container's use
 * `--memory 8G` -> Restricts the container to 8GB RAM
 * `--publish` -> Specifies the ports that the container exposes<br>
